@@ -85,14 +85,14 @@
 </p>
 
 <p align="center">
-Last update on Tue Dec 01 2026
+Last update on Wed Dec 02 2026
 </p>
 
 <p align="center">
-31 days before new years
+30 days before new years
 </p>
 
 <p align="center">
-🤖 This README.md is updated with surprise 😲, by Lot-Bot 🤖
+🤖 This README.md is updated with excitement 🎉, by Lot-Bot 🤖
 </p>
 
