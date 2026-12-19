@@ -85,11 +85,11 @@
 </p>
 
 <p align="center">
-Last update on Fri Dec 18 2026
+Last update on Sat Dec 19 2026
 </p>
 
 <p align="center">
-14 days before new years
+13 days before new years
 </p>
 
 <p align="center">
